@@ -20,24 +20,26 @@ Apply block policy: source `source_id` will no longer be used
 ```
 POST /policies/sticky.json
 -d {"issuer": "", "reason": ""}
-Apply sticky policy: once a source receives a connection to a target, the following connections 
-to the same target will be assigned to the same source
+Apply sticky policy: once a source receives a connection to a target,
+the following connections to the same target will be assigned to the 
+same source
 ```
 ```
 POST /policies/reserve.json
 -d {"source_id": "", "hosts": [""], "issuer": "", "reason": ""}
-Apply reserve policy: source `source_id` will only be used for connections to `hosts`,
-where hosts is a list of hostnames or ip addresses.
+Apply reserve policy: source `source_id` will only be used for connections
+to `hosts`, where hosts is a list of hostnames or ip addresses.
 ```
 ```
 POST /policies/avoid.json
 -d {"source_id": "", "target": "", "issuer": "", "reason": ""}
-Apply reserve policy: source `source_id` will not be used for connections to `target`
+Apply reserve policy: source `source_id` will not be used for connections
+to `target.
 ```
 ```
 GET /metrics.json
-Forwards the request to a local prometheus api/v1/query endpoint, preserving headers,
-query parameters and request body
+Forwards the request to a local prometheus api/v1/query endpoint,
+preserving headers, query parameters and request body.
 ```
 ```
 GET /metrics
