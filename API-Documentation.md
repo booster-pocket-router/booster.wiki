@@ -37,11 +37,6 @@ Apply reserve policy: source `source_id` will not be used for connections
 to `target.
 ```
 ```
-GET /metrics.json
-Forwards the request to a local prometheus api/v1/query endpoint,
-preserving headers, query parameters and request body.
-```
-```
 GET /metrics
 List the metrics exposed by the server using prometheus export encoding
 ```
